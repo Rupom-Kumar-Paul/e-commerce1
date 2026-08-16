@@ -27,10 +27,12 @@
     @forelse($products as $product)
 
         <tr>
+            <th>Category</th>
             <td>{{ $product->id }}</td>
             <td>{{ $product->name }}</td>
             <td>{{ $product->price }}</td>
             <td>{{ $product->stock }}</td>
+            <td>{{ $product->category->name }}</td>
 
             <td>
                 <a href="{{ route('products.edit', $product) }}">
